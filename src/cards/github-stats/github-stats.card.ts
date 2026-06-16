@@ -13,11 +13,11 @@ export class GitHubStatsCard implements ICard {
   async fetchData(http: HttpService): Promise<Record<string, unknown>> {
     const fetcher = new GitHubStatsFetcher(http, this.username)
     const data = await fetcher.fetch()
-    return { ...data }
+    return { ...data, platformName: 'Github', prLabel: 'Pull Requests' }
   }
 
   getTemplate(): string {
-    return readFileSync(resolve(__dirname, 'template.html'), 'utf-8')
+    return readFileSync(resolve(__dirname, 'stats-template.html'), 'utf-8')
   }
 
   getConfig(): Record<string, unknown> {
