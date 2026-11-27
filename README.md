@@ -4,8 +4,6 @@
 +string dy,dx;stringstream(name)>>dy>>dx;name=dx+' '+dy;
 ``` -->
 
-<!-- [![gayanvoice/top-github-users/indonesia](https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/indonesia/ikhsan3adi.svg)](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/indonesia.md#ikhsan3adi) -->
-
 <!-- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/K5R429FAIR) -->
 
 <h1 align="center">
@@ -40,3 +38,47 @@
 | [`lyrachi`](https://github.com/ikhsan3adi/lyrachi)                                           | A Rust terminal app that follows your music player and shows timed, word-level karaoke lyrics, including translations and duet parts.                                           |
 | [`RuwetMeter`](https://github.com/ikhsan3adi/RuwetMeter)                                     | Scrapes Indonesian news, has an LLM rate how messy the day is, and answers follow-up questions in a RAG chatbot.                                                                |
 | [`polban-datacore`](https://github.com/muhamadSyahid/polban-datacore)                        | Pulls academic data from [Polban Dataverse](https://github.com/ikhsan3adi/polban-dataverse) into materialized views and serves it through a cached REST API, built with NestJS. |
+
+<details>
+  <summary><i>Some stat...</i></summary>
+  <div align="center">
+    <a href="https://github.com/ikhsan3adi?tab=repositories">
+      <picture>
+        <source
+          srcset="https://github-readme-stats.vercel.app/api?username=ikhsan3adi&show_icons=true&theme=cobalt&include_all_commits=true&rank_icon=percentile&number_format=long&show=prs_merged%2Cprs_merged_percentage%2Cdiscussions_answered"
+          media="(prefers-color-scheme: dark)"
+        />
+        <img align="center" src="https://github-readme-stats.vercel.app/api?username=ikhsan3adi&show_icons=true&theme=vue&include_all_commits=true&rank_icon=percentile&number_format=long&show=prs_merged,prs_merged_percentage,discussions_answered"
+        alt="ikhsan3adi" title="Stats" width="57%" />
+      </picture>
+    </a>
+    <a href="https://github.com/ikhsan3adi?tab=repositories">
+      <picture>
+        <source
+          srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ikhsan3adi&theme=cobalt&hide=cmake%2Cobjective-c%2Cswift&langs_count=12&size_weight=0.75&count_weight=0.25&layout=compact&exclude_repo=kotlin-pets-app"
+          media="(prefers-color-scheme: dark)"
+        />
+      <img align="center"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikhsan3adi&theme=vue&hide=cmake,objective-c&langs_count=12&size_weight=0.75&count_weight=0.25&layout=compact&exclude_repo=kotlin-pets-app"
+        alt="ikhsan3adi" title="Most used languages" width="41%" />
+      </picture>
+    </a>
+  </div>
+  <div align="center">
+    <a href="https://github.com/ikhsan3adi?tab=repositories">
+      <picture>
+        <source
+          srcset="https://github-readme-activity-graph.vercel.app/graph?username=ikhsan3adi&theme=material-palenight&radius=16&area=true&height=250"
+          media="(prefers-color-scheme: dark)"
+        />
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=ikhsan3adi&theme=vue&radius=16&area=true&height=250" title="Contribution graph" width="99%" alt="contribution graph" />
+      </picture>
+    </a>
+  </div>
+  
+  <div align="center">
+    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/indonesia.md#ikhsan3adi">
+      <img src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/indonesia/ikhsan3adi.svg" />
+    </a>
+  </div>
+</details>
