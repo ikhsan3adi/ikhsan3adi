@@ -8,7 +8,7 @@
 
 <h1 align="center">
   <a href="https://ikhsan3adi.is-a.dev">
-    <img src="./profiles/cop.svg" />
+    <img src="./twentytwo/header.svg" />
   </a>
 </h1>
 
@@ -41,7 +41,7 @@
 
 <details>
   <summary><i>Some stat...</i></summary>
-  <div align="center">
+  <!-- <div align="center">
     <a href="https://github.com/ikhsan3adi?tab=repositories">
       <picture>
         <source
@@ -74,7 +74,7 @@
         <img src="https://github-readme-activity-graph.vercel.app/graph?username=ikhsan3adi&theme=vue&radius=16&area=true&height=250" title="Contribution graph" width="99%" alt="contribution graph" />
       </picture>
     </a>
-  </div>
+  </div> -->
   
   <div align="center">
     <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/indonesia.md#ikhsan3adi">
