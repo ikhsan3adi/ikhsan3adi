@@ -1,36 +1,49 @@
-<!-- ```diff
-+reverse(name.begin(),name.end());
-+name.push_back(name[0]);name=name.erase(0,1);
-+string dy,dx;stringstream(name)>>dy>>dx;name=dx+' '+dy;
-``` -->
-
-<!-- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/K5R429FAIR) -->
-
-<h1 align="center">
+<div align="center">
   <a href="https://ikhsan3adi.is-a.dev">
-    <img src="./twentytwo/header.svg" />
+    <img src="./twentytwo/header.svg" alt="ikhsan3adi" width="100%" />
   </a>
-</h1>
+  <br>
+  <p>
+    <a href="https://ikhsan3adi.is-a.dev">
+      <img src="https://img.shields.io/badge/web-ikhsan3adi.is--a.dev-1e293b?style=flat-square&logo=firefox&logoColor=22ddcd&color=de86ea&labelColor=1e293b" alt="Website" />
+    </a>
+    <a href="https://github.com/ikhsan3adi?tab=followers">
+      <img src="https://img.shields.io/github/followers/ikhsan3adi?style=flat-square&label=Followers&color=22ddcd&labelColor=1e293b" alt="GitHub Followers" />
+    </a>
+    <a href="https://github.com/ikhsan3adi?tab=stars">
+      <img src="https://img.shields.io/github/stars/ikhsan3adi?style=flat-square&label=Stars&color=f5c1c6&labelColor=1e293b" alt="GitHub Stars" />
+    </a>
+    <br>
+    <img src="https://komarev.com/ghpvc/?username=ikhsan3adi&style=flat-square&label=Profile+Views&color=de86ea" alt="Profile Views" />
+  </p>
+</div>
 
-### Interested In
-- `Fullstack Development`
-- `CLI Tools`
-- `Data Pipeline & Processing`
-- `System Design`
-- `Desktop App`
-- `AI Integration`
-- `Utility or Automation Tools`
+---
 
-### Familiar Tech Stack
-- `NodeJS/Bun`
-- `Golang`
-- `PHP`
-- `Rust`
-- `Dart/Flutter`
+<h3 align="center">Interested In</h3>
+<div align="center">
+  <kbd>Fullstack Development</kbd>
+  <kbd>CLI Tools</kbd>
+  <kbd>Data Pipeline & Processing</kbd>
+  <kbd>System Design</kbd>
+  <kbd>Desktop App</kbd>
+  <kbd>AI Integration</kbd>
+  <kbd>Utility & Automation Tools</kbd>
+</div>
 
-### Highlighted Projects
+<h3 align="center">Familiar Tech Stack</h3>
+<div align="center">
+  <kbd>Node.js / Bun</kbd>
+  <kbd>Golang</kbd>
+  <kbd>Rust</kbd>
+  <kbd>PHP</kbd>
+  <kbd>Dart / Flutter</kbd>
+</div>
+
+<h3 align="center">Highlighted Projects</h3>
+
 | Project                                                                                      | Description                                                                                                                                                                     |
-| -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| :------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [`aegisworks/ai-sales`](https://ikhsan3adi.is-a.dev/%24projects%24/ai-sales-aegisworks)      | B2B sales CRM I worked on during a 17-week internship at Aegisworks. WhatsApp inbox, Kanban board, and AI draft replies, built with Go and Next.js.                             |
 | [`gemini-web2api`](https://github.com/ikhsan3adi/gemini-web2api)                             | A Go proxy that exposes Gemini's web UI as an OpenAI-compatible API with no API key. Ships as a single static binary.                                                           |
 | [`absensi-sekolah-qr-code`](https://github.com/ikhsan3adi/absensi-sekolah-qr-code)           | QR-code school attendance for admins, teachers, and students, with holiday scheduling and WhatsApp notifications.                                                               |
@@ -41,7 +54,7 @@
 
 <details>
   <summary><i>Some stat...</i></summary>
-  <!-- <div align="center">
+  <div align="center">
     <a href="https://github.com/ikhsan3adi?tab=repositories">
       <picture>
         <source
@@ -74,7 +87,7 @@
         <img src="https://github-readme-activity-graph.vercel.app/graph?username=ikhsan3adi&theme=vue&radius=16&area=true&height=250" title="Contribution graph" width="99%" alt="contribution graph" />
       </picture>
     </a>
-  </div> -->
+  </div>
   
   <div align="center">
     <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/indonesia.md#ikhsan3adi">
